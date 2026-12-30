@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="OFFLINE ARCADE">
+  <defs>
+    <linearGradient id="oa-fav-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7657FF" />
+      <stop offset="100%" stop-color="#00C8FF" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#oa-fav-bg)" />
+  <path
+    d="M17 26C17 21.5817 20.5817 18 25 18H39C43.4183 18 47 21.5817 47 26L49 38C49.8 42.5 46.3 46.5 41.7 46.5C38.9 46.5 36.4 45 35.1 42.5L33.4 39.2H30.6L28.9 42.5C27.6 45 25.1 46.5 22.3 46.5C17.7 46.5 14.2 42.5 15 38L17 26Z"
+    fill="#FFFFFF"
+  />
+  <rect x="20" y="29" width="11" height="3.8" rx="1.9" fill="#7657FF" />
+  <rect x="23.6" y="25.4" width="3.8" height="11" rx="1.9" fill="#7657FF" />
+  <circle cx="38" cy="27.5" r="2.6" fill="#7657FF" />
+  <circle cx="42" cy="31.5" r="2.6" fill="#22C55E" />
+  <circle cx="34" cy="31.5" r="2.6" fill="#F59E0B" />
+  <circle cx="38" cy="35.5" r="2.6" fill="#00C8FF" />
+</svg>

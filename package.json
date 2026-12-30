@@ -1,0 +1,40 @@
+{
+  "name": "offline-arcade",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OFFLINE ARCADE – All-in-One Mini Games PWA. Play Anywhere. No Wi-Fi Needed.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "icons": "node scripts/generate-icons.mjs",
+    "verify:catalog": "node scripts/verify-games.mjs --catalog-only",
+    "verify:games": "node scripts/verify-games.mjs",
+    "audit:offline": "node scripts/audit-offline.mjs"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "workbox-window": "^7.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

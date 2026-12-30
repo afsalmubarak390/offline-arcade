@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+
+  --oa-bg-primary: #f4f5f8;
+  --oa-bg-secondary: #ffffff;
+  --oa-bg-card: #ffffff;
+  --oa-bg-elevated: #eceff5;
+  --oa-bg-subtle: #e2e6ef;
+  --oa-border: rgba(15, 23, 42, 0.09);
+  --oa-border-strong: rgba(15, 23, 42, 0.16);
+  --oa-ink: #0f172a;
+  --oa-muted: #525866;
+  --oa-accent: #6344f5;
+  --oa-accent-cyan: #0099cc;
+  --oa-success: #16a34a;
+  --oa-warning: #d97706;
+  --oa-danger: #dc2626;
+  --oa-shadow-card: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --oa-shadow-pop: 0 18px 48px rgba(15, 23, 42, 0.16);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --oa-bg-primary: #101114;
+  --oa-bg-secondary: #191b22;
+  --oa-bg-card: #222630;
+  --oa-bg-elevated: #2a2f3d;
+  --oa-bg-subtle: #1e222b;
+  --oa-border: rgba(255, 255, 255, 0.08);
+  --oa-border-strong: rgba(255, 255, 255, 0.16);
+  --oa-ink: #ffffff;
+  --oa-muted: #a1a1aa;
+  --oa-accent: #7657ff;
+  --oa-accent-cyan: #00c8ff;
+  --oa-success: #22c55e;
+  --oa-warning: #f59e0b;
+  --oa-danger: #ef4444;
+  --oa-shadow-card: 0 6px 20px rgba(0, 0, 0, 0.32);
+  --oa-shadow-pop: 0 24px 64px rgba(0, 0, 0, 0.58);
+}
+
+@theme inline {
+  --color-primary: var(--oa-bg-primary);
+  --color-secondary: var(--oa-bg-secondary);
+  --color-card: var(--oa-bg-card);
+  --color-elevated: var(--oa-bg-elevated);
+  --color-subtle: var(--oa-bg-subtle);
+  --color-border: var(--oa-border);
+  --color-border-strong: var(--oa-border-strong);
+  --color-ink: var(--oa-ink);
+  --color-muted: var(--oa-muted);
+  --color-accent: var(--oa-accent);
+  --color-accent-cyan: var(--oa-accent-cyan);
+  --color-success: var(--oa-success);
+  --color-warning: var(--oa-warning);
+  --color-danger: var(--oa-danger);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    background-color: var(--oa-bg-primary);
+    color: var(--oa-ink);
+    font-family: var(--font-sans);
+    overscroll-behavior: contain;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  button,
+  a,
+  [role="button"],
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+
+  /* Prevent duplicate native search cancel icon in WebKit/Blink */
+  input[type="search"]::-webkit-search-decoration,
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-results-button,
+  input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pl-safe {
+  padding-left: env(safe-area-inset-left, 0px);
+}
+
+.pr-safe {
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.oa-card-shadow {
+  box-shadow: var(--oa-shadow-card);
+}
+
+.oa-pop-shadow {
+  box-shadow: var(--oa-shadow-pop);
+}
+
+@keyframes oa-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes oa-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes oa-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes oa-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.oa-page-in {
+  animation: oa-page-in 220ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.oa-fade-in {
+  animation: oa-fade-in 180ms ease-out both;
+}
+
+.oa-pop-in {
+  animation: oa-pop-in 220ms cubic-bezier(0.18, 0.89, 0.32, 1.2) both;
+}
+
+.oa-slide-up {
+  animation: oa-slide-up 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

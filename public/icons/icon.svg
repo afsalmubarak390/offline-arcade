@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="OFFLINE ARCADE">
+  <defs>
+    <linearGradient id="oa-app-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191C26" />
+      <stop offset="100%" stop-color="#101114" />
+    </linearGradient>
+    <radialGradient id="oa-app-glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#7657FF" stop-opacity="0.48" />
+      <stop offset="55%" stop-color="#00C8FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="oa-app-diamond" x1="120" y1="88" x2="392" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7657FF" />
+      <stop offset="50%" stop-color="#4F8CFF" />
+      <stop offset="100%" stop-color="#00C8FF" />
+    </linearGradient>
+    <linearGradient id="oa-app-pad" x1="116" y1="184" x2="396" y2="348" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DCE6FF" />
+    </linearGradient>
+    <linearGradient id="oa-app-dpad" x1="156" y1="224" x2="220" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7657FF" />
+      <stop offset="100%" stop-color="#4F38CC" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#oa-app-bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#oa-app-glow)" />
+  <path
+    d="M256 64L426 256L256 448L86 256L256 64Z"
+    fill="url(#oa-app-diamond)"
+  />
+  <path
+    d="M256 98L394 256L256 414L118 256L256 98Z"
+    fill="#101114"
+    fill-opacity="0.22"
+  />
+  <path
+    d="M150 218C150 189.281 173.281 166 202 166H310C338.719 166 362 189.281 362 218L376 296C381.4 326 358.3 354 327.8 354C309.5 354 292.7 343.9 284.1 327.7L271.5 304H240.5L227.9 327.7C219.3 343.9 202.5 354 184.2 354C153.7 354 130.6 326 136 296L150 218Z"
+    fill="url(#oa-app-pad)"
+  />
+  <rect x="172" y="242" width="76" height="24" rx="12" fill="url(#oa-app-dpad)" />
+  <rect x="198" y="216" width="24" height="76" rx="12" fill="url(#oa-app-dpad)" />
+  <circle cx="304" cy="222" r="16" fill="#7657FF" />
+  <circle cx="334" cy="252" r="16" fill="#22C55E" />
+  <circle cx="274" cy="252" r="16" fill="#F59E0B" />
+  <circle cx="304" cy="282" r="16" fill="#00C8FF" />
+  <rect x="242" y="196" width="28" height="10" rx="5" fill="#191B22" fill-opacity="0.35" />
+</svg>
